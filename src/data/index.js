@@ -109,7 +109,18 @@ export const projects = [
     experience: 'Vivência em um ambiente de desenvolvimento full stack utilizando React, Node.js, TypeScript, Java, Spring Boot, Docker e MySQL para a construção de uma plataforma voltada ao controle de apontamento de horas e gestão de processos administrativos. A atuação como Scrum Master proporcionou experiência prática na aplicação de metodologias ágeis, organização de sprints, acompanhamento de entregas e alinhamento entre equipe e cliente. O projeto contribui para o desenvolvimento de habilidades de liderança, comunicação interpessoal, resolução de problemas e tomada de decisões, além de fortalecer a capacidade de adaptação diante de mudanças de requisitos e desafios técnicos. A constante interação entre os membros da equipe favorece o trabalho colaborativo, o compartilhamento de conhecimento e a construção de soluções eficientes, proporcionando uma visão ampla do ciclo completo de desenvolvimento de software, desde o levantamento de requisitos até a entrega do produto.'
 ,
     href: 'https://github.com/Team-Chronos/API-DSM-3SEMESTRE-2026.git',
-    status: 'Em andamento',
+    status: 'Concluído',
+  },
+    {
+    title: 'API 4 — AgriTech (Vulture API)',
+    description: 'Projeto Integrador do 4º semestre da FATEC. Solução IoT de monitoramento meteorológico composta por estação de baixo custo, datalogger e plataforma web para áreas agrícolas.',
+    problem: 'Dificuldade em coletar, processar e disponibilizar, de forma confiável e quase em tempo real, os grandes volumes de dados climáticos gerados por uma quantidade crescente de sensores distribuídos em áreas agrícolas extensas, mantendo disponibilidade e precisão das informações.',
+    solution: 'Plataforma que integra estações meteorológicas, ingestão de dados via MQTT e interface web, permitindo cadastrar estações, sensores, usuários e propriedades, acompanhar dados atuais e históricos, configurar alertas e identificar falhas de comunicação, com foco em escalabilidade e integridade dos dados.',
+    tags: ['Next.js', 'React', 'TypeScript', 'NodeJS', 'Fastify', 'Python', 'MQTT', 'Redis', 'PostgreSQL', 'Docker', 'Tailwind'],
+    participation: 'Atuação como Product Owner e responsável pela documentação, definindo e priorizando o backlog, escrevendo as User Stories e mantendo a rastreabilidade entre requisitos, Jira, Confluence e entregas.',
+    experience: 'Vivência em um projeto de arquitetura moderna que combina frontend em Next.js, backend em Node.js com Fastify estruturado como monólito modular, serviços de ingestão em Python, comunicação IoT via MQTT, Redis e PostgreSQL. A atuação como Product Owner proporcionou experiência prática na gestão do Product Backlog, refinamento de User Stories, definição de critérios de aceite e priorização de entregas junto à equipe e ao cliente. A responsabilidade pela documentação fortaleceu a organização, a comunicação e a visão de rastreabilidade entre Jira, branches, commits e Pull Requests. O projeto também ampliou a compreensão sobre escalabilidade, disponibilidade, integração de dispositivos IoT e boas práticas de CI/CD em um ambiente colaborativo.',
+    href: 'https://github.com/Vulture-API/API-DSM-4SEMESTRE-2026.git',
+    status: 'Concluído',
   },
 ];
 
